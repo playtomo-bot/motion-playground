@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>Motion Playground</title>
+<meta name="description" content="Camera motion games for little kids: jump, duck, pop bubbles and save goals in front of the TV.">
+<meta name="theme-color" content="#2b9bf4">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<video id="video" playsinline muted></video>
+<canvas id="stage"></canvas>
+
+<section id="start">
+  <div class="wrap">
+    <div>
+      <h1>Motion<br>Playground</h1>
+      <p class="lead">Jump, duck, pop and save. The camera sees you move!</p>
+    </div>
+    <div class="panel">
+      <div class="row">
+        <span>Players</span>
+        <div class="seg" id="players" role="group" aria-label="Players">
+          <button type="button" data-n="1" aria-pressed="true">1</button>
+          <button type="button" data-n="2" aria-pressed="false">2</button>
+        </div>
+      </div>
+      <button type="button" id="go" class="big">Start</button>
+      <p id="status" class="status" role="status"></p>
+      <details>
+        <summary>Setting up on the TV</summary>
+        <ol>
+          <li>Connect the phone to the TV with a USB‑C to HDMI cable (or Smart View).</li>
+          <li>Turn the phone sideways and stand it under the TV, front camera facing the room.</li>
+          <li>Stand 2–3 big steps back so the camera sees you from head to toes.</li>
+        </ol>
+      </details>
+      <p class="small"><a href="?sim" id="simlink">Try without a camera</a> (keyboard and mouse)</p>
+    </div>
+  </div>
+</section>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
